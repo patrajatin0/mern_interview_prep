@@ -1,0 +1,71 @@
+var//
+
+var is a key word to declare the function scoped variable where it store the value in glabolly . here we can reassigne the value and also update the value .here if we write the var inside the function can reassigne and upadte in same scoped
+
+
+let// 
+let is a key word to declar the block scoped variable .it means if we declare the variable inside the function then we can't reassign in same scope but we can update it but if we reassign it we can create in another scope and reassigne it but update every time 
+
+const//
+
+const is a key word to declar the block scoped variable .it means if we declare the variable inside the scope we can't reassigne and also can't updated but in othere scope we can do it 
+
+Hoisting//
+it is a concept we can log the variable before initialization  it will showing in var case undefined but in let and const it will showing  not definde the variable before intialization and it goes to temporal ded zone becase it create a separate memory fot it self
+
+
+function///
+
+function in javascript is a block of reuseabel code designed to perform a specific task .function can accepts input as a parameter and return the value as it is 
+
+scope///
+
+it is a set of rule wher the accessibility of variables functions and objects in some part of the code during execution
+
+there is two type of scopes global scope and block scope 
+
+where global scope we acces the variable every where but in block scope we can't access it only acces were we declare it in the scope only 
+
+
+
+1.What is the difference between var, let, and const?
+ans:-  var is a functional scope and let,const is a blocked scope
+2. Which keyword allows redeclaration in the same scope?
+ans:- var keyword redeclaration in same scope
+3.Which keyword is block-scoped? 
+ans:- let and const
+4. Can you update the value of a const variable?
+ans:- No we can't update the const variable
+5. Why is let preferred over var in modern JavaScript? 
+ans:- because var create a bug in the mordern js but let cant do any bug and update the vale safely
+6. What will happen if you use a variable before declaring it with let? 
+ans:- it goes to hoisting but in temporal ded zone
+7. What is the scope of a variable declared inside a block using var?
+ans:- it goes to the functional scope
+8. What is the scope of a variable declared inside a block using let?
+ans: it goes to block scope
+9.What is the difference between a regular function and an arrow function?
+ans:- in regular function we can execute the function before intialization and it goes to hoisting but in arrow function we can't do this if we will do execution before initialization then it will give a error token
+10. Can arrow functions be used as constructors?
+ans:- No we cant used as constructors
+11. How do arrow functions handle the this keyword?
+ans:-Instead, they inherit this from their surrounding (outer) scope.
+This is called lexical this.
+12. What is the main advantage of arrow functions? 
+ans:- It is the shortes way to declare a function 
+13. Can you write an arrow function without parentheses?
+ans:- Yes we can write the arrow function without parenthesis
+14. What happens if a function does not return anything?
+ans:- It gives undefined automatically 
+15.What is the difference between function declaration and function expression? 
+ans:- in function declaration we can hoisted it but in function expresson we can't hoisted it
+16. What is hoisting in JavaScript?
+ans:- In javascript hoisting is concept which we can execute the function are any value before declare but it will showing undefined
+17. Are var, let, and const hoisted? Explain the difference
+ans:- Yes but in var we can hoisted and it will give me the value undefined but in let and const it also hoisted but it will goese into a temporal dedzone 
+18. What is the difference between global scope and local scope?
+ans:- In global scope we can access the value every where but in local scope we can't access the value outside of the scope
+19. What is block scope? 
+ans:- Block scoped is a concept which we can access the value where we declare but can't access it outside of the scope
+20. Why does accessing a let variable before declaration cause an error but var does not?
+ans:- because it var is a functional scope key word and let is a block scoped keyword
